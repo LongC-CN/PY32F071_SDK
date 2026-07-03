@@ -1,0 +1,27 @@
+﻿# ============================================================
+# SDK 文件来源追踪表
+# 官方SDK: PY32F071_Firmware_V1.1.1
+# 发布时间：2026.06.04
+#
+# 过滤规则: 仅复制 py32f071_hal* / py32f0xx_hal* / py32f071_ll* 文件
+# ============================================================
+
+# 本仓库路径                      官方SDK路径                                                         文件说明
+# ----                            ----                                                               ----
+
+CMSIS/Core/Include/              PY32F071_Firmware_V1.1.1/Drivers/CMSIS/Include/                      6 个 CMSIS Core 头文件
+CMSIS/Device/Include/            PY32F071_Firmware_V1.1.1/Drivers/CMSIS/Device/PY32F071/Include/      3 个设备头文件
+
+hal/Inc/                         PY32F071_Firmware_V1.1.1/Drivers/PY32F071_HAL_Driver/Inc/            HAL 驱动头文件（37 个）
+hal/Src/                         PY32F071_Firmware_V1.1.1/Drivers/PY32F071_HAL_Driver/Src/            HAL 驱动源文件（36 个）
+
+ll/Inc/                          PY32F071_Firmware_V1.1.1/Drivers/PY32F071_HAL_Driver/Inc/            LL 驱动头文件（26 个）
+ll/Src/                          PY32F071_Firmware_V1.1.1/Drivers/PY32F071_HAL_Driver/Src/            LL 驱动源文件（18 个）
+
+startup/                         PY32F071_Firmware_V1.1.1/Templates/PY32F071xx_Templates/EIDE/        启动汇编文件
+linker/                          PY32F071_Firmware_V1.1.1/Templates/PY32F071xx_Templates/EIDE/        链接脚本
+
+# ============================================================
+# 更新 SDK 时，从官方 SDK 对应目录覆盖上述目录即可。
+# HAL 和 LL 文件通过文件名前缀（py32f071_hal / py32f071_ll）自动区分。
+# ============================================================
